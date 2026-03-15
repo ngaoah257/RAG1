@@ -1,0 +1,12 @@
+{
+  "input_file": "capcua_1sobenhUT_1-6.chunks.jsonl",
+  "retrieval_type": "gemini_embeddings",
+  "model_name": "models/gemini-embedding-2-preview",
+  "num_vectors": 108,
+  "embedding_dim": 3072,
+  "indexed_field": "search_text",
+  "files": {
+    "faiss_index": "index.faiss",
+    "metadata": "metadata.pkl"
+  }
+}

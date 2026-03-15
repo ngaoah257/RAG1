@@ -1,0 +1,12 @@
+{
+  "input_file": "3128-QD-BYT.chunks.jsonl",
+  "retrieval_type": "gemini_embeddings",
+  "model_name": "gemini-embedding-2-preview",
+  "num_vectors": 167,
+  "embedding_dim": 3072,
+  "indexed_field": "search_text",
+  "files": {
+    "faiss_index": "index.faiss",
+    "metadata": "metadata.pkl"
+  }
+}

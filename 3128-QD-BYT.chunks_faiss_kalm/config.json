@@ -1,0 +1,14 @@
+{
+  "input_file": "3128-QD-BYT.chunks.jsonl",
+  "retrieval_type": "kalm_local_embeddings",
+  "model_name": "HIT-TMG/KaLM-embedding-multilingual-mini-instruct-v2",
+  "num_vectors": 167,
+  "embedding_dim": 896,
+  "indexed_field": "search_text",
+  "max_seq_length": 2048,
+  "batch_size": 32,
+  "files": {
+    "faiss_index": "index.faiss",
+    "metadata": "metadata.pkl"
+  }
+}
